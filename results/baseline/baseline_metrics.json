@@ -1,0 +1,16 @@
+{
+  "Equal Weight": {
+    "Total Return": 0.024803234563760546,
+    "Annual Return": 0.02490327260432257,
+    "Annual Volatility": 0.17287892900689025,
+    "Sharpe Ratio": 0.22864957217609477,
+    "Max Drawdown": -0.1545554175339855
+  },
+  "Original A2C": {
+    "Total Return": 0.01830298739130587,
+    "Annual Return": 0.018376573613329672,
+    "Annual Volatility": 0.17048506281378836,
+    "Sharpe Ratio": 0.19198230143675357,
+    "Max Drawdown": -0.15108323065554308
+  }
+}

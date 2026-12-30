@@ -1,0 +1,82 @@
+{
+  "ticker_list": [
+    "AAPL",
+    "AMGN",
+    "AXP",
+    "BA",
+    "CAT",
+    "CRM",
+    "CSCO",
+    "CVX",
+    "DIS",
+    "GS",
+    "HD",
+    "HON",
+    "IBM",
+    "INTC",
+    "JNJ",
+    "JPM",
+    "KO",
+    "MCD",
+    "MMM",
+    "MRK",
+    "MSFT",
+    "NKE",
+    "PG",
+    "TRV",
+    "UNH",
+    "V",
+    "VZ",
+    "WMT"
+  ],
+  "success_count": 28,
+  "failed_tickers": {
+    "WBA": "no data returned (empty DataFrame)",
+    "DOW": "no data returned (empty DataFrame)"
+  },
+  "total_tickers_requested": 30,
+  "date_range": [
+    "2009-01-02",
+    "2018-12-31"
+  ],
+  "num_trading_days": 2516,
+  "num_rows": 70448,
+  "columns": [
+    "date",
+    "tic",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "macd",
+    "boll_ub",
+    "boll_lb",
+    "rsi_30",
+    "cci_30",
+    "dx_30",
+    "close_30_sma",
+    "close_60_sma"
+  ],
+  "cov_shape": "(28, 28)",
+  "has_cov_list": true,
+  "has_return_list": true,
+  "train": {
+    "start": "2010-01-04 00:00:00",
+    "end": "2016-12-30 00:00:00",
+    "rows": 49336,
+    "trading_days": "1762"
+  },
+  "val": {
+    "start": "2017-01-03 00:00:00",
+    "end": "2017-12-29 00:00:00",
+    "rows": 7028,
+    "trading_days": "251"
+  },
+  "test": {
+    "start": "2018-01-02 00:00:00",
+    "end": "2018-12-31 00:00:00",
+    "rows": 7028,
+    "trading_days": "251"
+  }
+}

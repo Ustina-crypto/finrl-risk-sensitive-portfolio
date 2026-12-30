@@ -1,0 +1,29 @@
+{
+  "exp_id": "exp1_original",
+  "display": "Original A2C",
+  "seed": 42,
+  "reward_mode": "original",
+  "risk_lambda": 0.0,
+  "test_metrics": {
+    "Total Return": 0.01830298739130587,
+    "Annual Return": 0.018376573613329672,
+    "Annual Volatility": 0.17048506281378836,
+    "Sharpe Ratio": 0.19198230143675357,
+    "Max Drawdown": -0.15108323065554308
+  },
+  "val_metrics": {
+    "Total Return": 0.308102305557477,
+    "Annual Return": 0.3095027630619307,
+    "Annual Volatility": 0.06348812347613493,
+    "Sharpe Ratio": 4.281074443880679,
+    "Max Drawdown": -0.024795485828558728
+  },
+  "test_diagnostics": {
+    "Mean Ex-ante Ann. Vol": 0.12223729649608144,
+    "Mean Daily Turnover": 0.0051941660318281626
+  },
+  "val_diagnostics": {
+    "Mean Ex-ante Ann. Vol": 0.08406288436170532,
+    "Mean Daily Turnover": 0.005725517212903397
+  }
+}

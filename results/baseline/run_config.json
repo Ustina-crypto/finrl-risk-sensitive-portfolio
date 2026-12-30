@@ -1,0 +1,143 @@
+{
+  "timesteps": 50000,
+  "seed": 42,
+  "run_name": "baseline",
+  "deterministic": true,
+  "learning_rate": 0.0002,
+  "n_steps": 5,
+  "ent_coef": 0.005,
+  "device": "cpu",
+  "torch_threads": 1,
+  "actual_timesteps": 50000,
+  "training_seconds": 87.33773816283792,
+  "elapsed_seconds": 91.59292180743068,
+  "N": 28,
+  "missing_tickers": [
+    "DOW",
+    "WBA"
+  ],
+  "dataset_meta": {
+    "ticker_list": [
+      "AAPL",
+      "AMGN",
+      "AXP",
+      "BA",
+      "CAT",
+      "CRM",
+      "CSCO",
+      "CVX",
+      "DIS",
+      "GS",
+      "HD",
+      "HON",
+      "IBM",
+      "INTC",
+      "JNJ",
+      "JPM",
+      "KO",
+      "MCD",
+      "MMM",
+      "MRK",
+      "MSFT",
+      "NKE",
+      "PG",
+      "TRV",
+      "UNH",
+      "V",
+      "VZ",
+      "WMT"
+    ],
+    "success_count": 28,
+    "failed_tickers": {
+      "WBA": "no data returned (empty DataFrame)",
+      "DOW": "no data returned (empty DataFrame)"
+    },
+    "total_tickers_requested": 30,
+    "date_range": [
+      "2009-01-02",
+      "2018-12-31"
+    ],
+    "num_trading_days": 2516,
+    "num_rows": 70448,
+    "columns": [
+      "date",
+      "tic",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "macd",
+      "boll_ub",
+      "boll_lb",
+      "rsi_30",
+      "cci_30",
+      "dx_30",
+      "close_30_sma",
+      "close_60_sma"
+    ],
+    "cov_shape": "(28, 28)",
+    "has_cov_list": true,
+    "has_return_list": true,
+    "train": {
+      "start": "2010-01-04 00:00:00",
+      "end": "2016-12-30 00:00:00",
+      "rows": 49336,
+      "trading_days": "1762"
+    },
+    "val": {
+      "start": "2017-01-03 00:00:00",
+      "end": "2017-12-29 00:00:00",
+      "rows": 7028,
+      "trading_days": "251"
+    },
+    "test": {
+      "start": "2018-01-02 00:00:00",
+      "end": "2018-12-31 00:00:00",
+      "rows": 7028,
+      "trading_days": "251"
+    }
+  },
+  "env_config": {
+    "stock_dim": 28,
+    "hmax": 100,
+    "initial_amount": 1000000.0,
+    "transaction_cost_pct": 0.001,
+    "reward_scaling": 0.0001,
+    "tech_indicator_list": [
+      "macd",
+      "boll_ub",
+      "boll_lb",
+      "rsi_30",
+      "cci_30",
+      "dx_30",
+      "close_30_sma",
+      "close_60_sma"
+    ],
+    "reward_mode": "original",
+    "apply_transaction_cost": false
+  },
+  "val_metrics": {
+    "Total Return": 0.308102305557477,
+    "Annual Return": 0.3095027630619307,
+    "Annual Volatility": 0.06348812347613493,
+    "Sharpe Ratio": 4.281074443880679,
+    "Max Drawdown": -0.024795485828558728
+  },
+  "test_metrics": {
+    "Total Return": 0.01830298739130587,
+    "Annual Return": 0.018376573613329672,
+    "Annual Volatility": 0.17048506281378836,
+    "Sharpe Ratio": 0.19198230143675357,
+    "Max Drawdown": -0.15108323065554308
+  },
+  "equal_weight_test_metrics": {
+    "Total Return": 0.024803234563760546,
+    "Annual Return": 0.02490327260432257,
+    "Annual Volatility": 0.17287892900689025,
+    "Sharpe Ratio": 0.22864957217609477,
+    "Max Drawdown": -0.1545554175339855
+  },
+  "stable_baselines3_version": "2.3.2",
+  "torch_version": "2.14.1+cu130"
+}

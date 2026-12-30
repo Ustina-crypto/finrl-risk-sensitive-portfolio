@@ -1,0 +1,29 @@
+{
+  "exp_id": "exp5_risk_0.005",
+  "display": "Risk A2C (\u03bb=0.005)",
+  "seed": 2024,
+  "reward_mode": "risk_sensitive",
+  "risk_lambda": 0.005,
+  "test_metrics": {
+    "Total Return": 0.014190627461868832,
+    "Annual Return": 0.014247564683543379,
+    "Annual Volatility": 0.17850542936224834,
+    "Sharpe Ratio": 0.16844495942734491,
+    "Max Drawdown": -0.1579540861228067
+  },
+  "val_metrics": {
+    "Total Return": 0.2991714492106765,
+    "Annual Return": 0.3005268484786703,
+    "Annual Volatility": 0.06901194183520498,
+    "Sharpe Ratio": 3.8439264868236713,
+    "Max Drawdown": -0.0333308362265039
+  },
+  "test_diagnostics": {
+    "Mean Ex-ante Ann. Vol": 0.12790288177277914,
+    "Mean Daily Turnover": 0.0028379249260534253
+  },
+  "val_diagnostics": {
+    "Mean Ex-ante Ann. Vol": 0.09102254335333596,
+    "Mean Daily Turnover": 0.0024187368223823474
+  }
+}

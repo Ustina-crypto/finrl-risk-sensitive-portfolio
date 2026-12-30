@@ -1,0 +1,491 @@
+{
+  "config": {
+    "timesteps": 50000,
+    "seeds": [
+      42,
+      123,
+      2024
+    ],
+    "workers": 5,
+    "a2c_kwargs": {
+      "policy": "MlpPolicy",
+      "n_steps": 5,
+      "ent_coef": 0.005,
+      "learning_rate": 0.0002,
+      "device": "cpu"
+    },
+    "risk_reward_scale": 1000.0,
+    "experiments": {
+      "exp1_original": {
+        "display": "Original A2C",
+        "reward_mode": "original",
+        "risk_lambda": 0.0
+      },
+      "exp2_log_return": {
+        "display": "Log-return A2C (\u03bb=0)",
+        "reward_mode": "risk_sensitive",
+        "risk_lambda": 0.0
+      },
+      "exp3_risk_0.001": {
+        "display": "Risk A2C (\u03bb=0.001)",
+        "reward_mode": "risk_sensitive",
+        "risk_lambda": 0.001
+      },
+      "exp4_risk_0.003": {
+        "display": "Risk A2C (\u03bb=0.003)",
+        "reward_mode": "risk_sensitive",
+        "risk_lambda": 0.003
+      },
+      "exp5_risk_0.005": {
+        "display": "Risk A2C (\u03bb=0.005)",
+        "reward_mode": "risk_sensitive",
+        "risk_lambda": 0.005
+      }
+    }
+  },
+  "equal_weight_test_metrics": {
+    "Total Return": 0.024803234563760546,
+    "Annual Return": 0.02490327260432257,
+    "Annual Volatility": 0.17287892900689025,
+    "Sharpe Ratio": 0.22864957217609477,
+    "Max Drawdown": -0.1545554175339855
+  },
+  "equal_weight_val_metrics": {
+    "Total Return": 0.29071156636698814,
+    "Annual Return": 0.2920245102642731,
+    "Annual Volatility": 0.06342599256428266,
+    "Sharpe Ratio": 4.0731440732225686,
+    "Max Drawdown": -0.027770816423219324
+  },
+  "selected_on_validation": {
+    "selected_exp_id": "exp3_risk_0.001",
+    "selected_display": "Risk A2C (\u03bb=0.001)",
+    "selected_lambda": 0.001,
+    "val_sharpe_mean": 4.073452586481806,
+    "val_sharpe_std": 0.24454122851753196
+  },
+  "experiments": [
+    {
+      "exp_id": "exp1_original",
+      "display": "Original A2C",
+      "reward_mode": "original",
+      "risk_lambda": 0.0,
+      "test": {
+        "Total Return": {
+          "mean": 0.021669178452379406,
+          "std": 0.004472954305906209
+        },
+        "Annual Return": {
+          "mean": 0.02175646834229661,
+          "std": 0.0044911775284085945
+        },
+        "Annual Volatility": {
+          "mean": 0.1732999668712399,
+          "std": 0.002476123401842806
+        },
+        "Sharpe Ratio": {
+          "mean": 0.21062512948853596,
+          "std": 0.025059957587653513
+        },
+        "Max Drawdown": {
+          "mean": -0.15254819549756557,
+          "std": 0.0024835190674299245
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.12347642123791298,
+          "std": 0.001082364641801754
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.003809795925867266,
+          "std": 0.0021067875139737613
+        }
+      },
+      "val": {
+        "Total Return": {
+          "mean": 0.2965016685725573,
+          "std": 0.010083508436568458
+        },
+        "Annual Return": {
+          "mean": 0.2978437503531441,
+          "std": 0.010134247813965085
+        },
+        "Annual Volatility": {
+          "mean": 0.06362226041942803,
+          "std": 0.00012307114368189084
+        },
+        "Sharpe Ratio": {
+          "mean": 4.131311218688111,
+          "std": 0.1299461189997039
+        },
+        "Max Drawdown": {
+          "mean": -0.027170738457461763,
+          "std": 0.0021044922129588484
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.08510711550408129,
+          "std": 0.0009705768677821848
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.003935161754111742,
+          "std": 0.0018592532136497719
+        }
+      },
+      "seeds": [
+        42,
+        123,
+        2024
+      ]
+    },
+    {
+      "exp_id": "exp2_log_return",
+      "display": "Log-return A2C (\u03bb=0)",
+      "reward_mode": "risk_sensitive",
+      "risk_lambda": 0.0,
+      "test": {
+        "Total Return": {
+          "mean": 0.02561174455259363,
+          "std": 0.009656240960994598
+        },
+        "Annual Return": {
+          "mean": 0.02571520540668752,
+          "std": 0.009695730215129083
+        },
+        "Annual Volatility": {
+          "mean": 0.1728691804876569,
+          "std": 0.0029844950392888966
+        },
+        "Sharpe Ratio": {
+          "mean": 0.233236957113953,
+          "std": 0.055405265135040564
+        },
+        "Max Drawdown": {
+          "mean": -0.15109830577899497,
+          "std": 0.008134022212464112
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.1239619258610316,
+          "std": 0.002657796076727749
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.004503438377559438,
+          "std": 0.001893906791588623
+        }
+      },
+      "val": {
+        "Total Return": {
+          "mean": 0.29218747409318446,
+          "std": 0.01043103639985456
+        },
+        "Annual Return": {
+          "mean": 0.29350792101986745,
+          "std": 0.010483381456857642
+        },
+        "Annual Volatility": {
+          "mean": 0.06516983729574126,
+          "std": 0.004151746580119476
+        },
+        "Sharpe Ratio": {
+          "mean": 3.9954952559037693,
+          "std": 0.31245074903198444
+        },
+        "Max Drawdown": {
+          "mean": -0.029403398087350374,
+          "std": 0.0063534894457391924
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.08702227274607126,
+          "std": 0.004745167732577871
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.0033787362929177307,
+          "std": 0.0012637557453132411
+        }
+      },
+      "seeds": [
+        42,
+        123,
+        2024
+      ]
+    },
+    {
+      "exp_id": "exp3_risk_0.001",
+      "display": "Risk A2C (\u03bb=0.001)",
+      "reward_mode": "risk_sensitive",
+      "risk_lambda": 0.001,
+      "test": {
+        "Total Return": {
+          "mean": 0.03154704633988229,
+          "std": 0.007298109974487698
+        },
+        "Annual Return": {
+          "mean": 0.031674770605234714,
+          "std": 0.0073280330159831205
+        },
+        "Annual Volatility": {
+          "mean": 0.17333803854333615,
+          "std": 0.0031768293861736477
+        },
+        "Sharpe Ratio": {
+          "mean": 0.2663827020946812,
+          "std": 0.040998734445234455
+        },
+        "Max Drawdown": {
+          "mean": -0.14995784957409317,
+          "std": 0.007557631194305604
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.12396253748614988,
+          "std": 0.002207546187448807
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.003046837854943472,
+          "std": 0.00028159297069854595
+        }
+      },
+      "val": {
+        "Total Return": {
+          "mean": 0.2954226992123831,
+          "std": 0.009079243342409943
+        },
+        "Annual Return": {
+          "mean": 0.29675934326857406,
+          "std": 0.009124810633751791
+        },
+        "Annual Volatility": {
+          "mean": 0.06445759734679067,
+          "std": 0.003517789051196259
+        },
+        "Sharpe Ratio": {
+          "mean": 4.073452586481806,
+          "std": 0.24454122851753196
+        },
+        "Max Drawdown": {
+          "mean": -0.028931173935227445,
+          "std": 0.005956453425188639
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.08645736077011477,
+          "std": 0.004690319883188012
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.0025112398848069237,
+          "std": 0.00036151388487639746
+        }
+      },
+      "seeds": [
+        42,
+        123,
+        2024
+      ]
+    },
+    {
+      "exp_id": "exp4_risk_0.003",
+      "display": "Risk A2C (\u03bb=0.003)",
+      "reward_mode": "risk_sensitive",
+      "risk_lambda": 0.003,
+      "test": {
+        "Total Return": {
+          "mean": 0.024471031134572385,
+          "std": 0.017090089159840813
+        },
+        "Annual Return": {
+          "mean": 0.024570094638053003,
+          "std": 0.017159515125033
+        },
+        "Annual Volatility": {
+          "mean": 0.17428895456349705,
+          "std": 0.004390912599288978
+        },
+        "Sharpe Ratio": {
+          "mean": 0.22543058042197975,
+          "std": 0.09705764615283273
+        },
+        "Max Drawdown": {
+          "mean": -0.1547820627141403,
+          "std": 0.009949430456142992
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.12471657845438311,
+          "std": 0.0031000743407074336
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.004390912528269408,
+          "std": 0.0024562794605211265
+        }
+      },
+      "val": {
+        "Total Return": {
+          "mean": 0.2951958195145163,
+          "std": 0.017062001865540216
+        },
+        "Annual Return": {
+          "mean": 0.2965315405246767,
+          "std": 0.01714738260141668
+        },
+        "Annual Volatility": {
+          "mean": 0.06580145654774644,
+          "std": 0.00399711804929234
+        },
+        "Sharpe Ratio": {
+          "mean": 3.9885883982932064,
+          "std": 0.28589639914207127
+        },
+        "Max Drawdown": {
+          "mean": -0.030720967696947283,
+          "std": 0.00577149983367171
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.08797597930626033,
+          "std": 0.0050913482568966115
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.0029667157238288176,
+          "std": 0.0018556227727963579
+        }
+      },
+      "seeds": [
+        42,
+        123,
+        2024
+      ]
+    },
+    {
+      "exp_id": "exp5_risk_0.005",
+      "display": "Risk A2C (\u03bb=0.005)",
+      "reward_mode": "risk_sensitive",
+      "risk_lambda": 0.005,
+      "test": {
+        "Total Return": {
+          "mean": 0.014998420110452567,
+          "std": 0.003473947301322426
+        },
+        "Annual Return": {
+          "mean": 0.015058638294723906,
+          "std": 0.0034880024182388308
+        },
+        "Annual Volatility": {
+          "mean": 0.17316134975544162,
+          "std": 0.004998601496377289
+        },
+        "Sharpe Ratio": {
+          "mean": 0.17307956002640013,
+          "std": 0.020207620831199476
+        },
+        "Max Drawdown": {
+          "mean": -0.1565269212610655,
+          "std": 0.004183395631813466
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.1238633736297871,
+          "std": 0.003556680323523404
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.005082307235610564,
+          "std": 0.0023835572332724067
+        }
+      },
+      "val": {
+        "Total Return": {
+          "mean": 0.28626330321144605,
+          "std": 0.013833124350971953
+        },
+        "Annual Return": {
+          "mean": 0.28755421144584803,
+          "std": 0.013902117693869778
+        },
+        "Annual Volatility": {
+          "mean": 0.06513092214159484,
+          "std": 0.0033822851457479103
+        },
+        "Sharpe Ratio": {
+          "mean": 3.916239638667834,
+          "std": 0.10000605896236875
+        },
+        "Max Drawdown": {
+          "mean": -0.029811263364572776,
+          "std": 0.0030593296098171095
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.08676923968952181,
+          "std": 0.003927278516223144
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.004229502854676748,
+          "std": 0.0017706067491977426
+        }
+      },
+      "seeds": [
+        42,
+        123,
+        2024
+      ]
+    },
+    {
+      "exp_id": "equal_weight",
+      "display": "Equal Weight",
+      "reward_mode": "n/a",
+      "risk_lambda": null,
+      "test": {
+        "Total Return": {
+          "mean": 0.024803234563760546,
+          "std": 0.0
+        },
+        "Annual Return": {
+          "mean": 0.02490327260432257,
+          "std": 0.0
+        },
+        "Annual Volatility": {
+          "mean": 0.17287892900689025,
+          "std": 0.0
+        },
+        "Sharpe Ratio": {
+          "mean": 0.22864957217609477,
+          "std": 0.0
+        },
+        "Max Drawdown": {
+          "mean": -0.1545554175339855,
+          "std": 0.0
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.12296799076665575,
+          "std": 0.0
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "val": {
+        "Total Return": {
+          "mean": 0.29071156636698814,
+          "std": 0.0
+        },
+        "Annual Return": {
+          "mean": 0.2920245102642731,
+          "std": 0.0
+        },
+        "Annual Volatility": {
+          "mean": 0.06342599256428266,
+          "std": 0.0
+        },
+        "Sharpe Ratio": {
+          "mean": 4.0731440732225686,
+          "std": 0.0
+        },
+        "Max Drawdown": {
+          "mean": -0.027770816423219324,
+          "std": 0.0
+        },
+        "Mean Ex-ante Ann. Vol": {
+          "mean": 0.085279826577404,
+          "std": 0.0
+        },
+        "Mean Daily Turnover": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "seeds": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "exp_id": "exp2_log_return",
+  "display": "Log-return A2C (\u03bb=0)",
+  "seed": 42,
+  "reward_mode": "risk_sensitive",
+  "risk_lambda": 0.0,
+  "test_metrics": {
+    "Total Return": 0.01680656093167543,
+    "Annual Return": 0.016874081127813634,
+    "Annual Volatility": 0.17140421574498202,
+    "Sharpe Ratio": 0.18325988146524064,
+    "Max Drawdown": -0.15571976139923593
+  },
+  "val_metrics": {
+    "Total Return": 0.28461875742212084,
+    "Annual Return": 0.28590126240148606,
+    "Annual Volatility": 0.0629107799202833,
+    "Sharpe Ratio": 4.030391026980231,
+    "Max Drawdown": -0.027750097735330104
+  },
+  "test_diagnostics": {
+    "Mean Ex-ante Ann. Vol": 0.12186743105338307,
+    "Mean Daily Turnover": 0.005744586126904837
+  },
+  "val_diagnostics": {
+    "Mean Ex-ante Ann. Vol": 0.08567430783359814,
+    "Mean Daily Turnover": 0.003721292860084286
+  }
+}
